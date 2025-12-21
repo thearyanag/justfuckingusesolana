@@ -118,6 +118,20 @@ body {
   box-shadow: 0 0 60px -15px rgba(20, 241, 149, 0.3);
 }
 
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
 /* Scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
